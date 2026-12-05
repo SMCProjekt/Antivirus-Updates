@@ -1,8 +1,6 @@
 # Antivirus – Updates
 
-Hier liegen die Programmdateien von **Antivirus**.
-
-**Erstinstallation:** [Antivirus.exe herunterladen (Version 1.5.0)](https://github.com/SMCProjekt/SecondMC-Antivirus-Updates/raw/main/releases/1.5.0/SecondMC-Antivirus.exe)
+**Erstinstallation:** [Antivirus.exe herunterladen (Version 1.5.0)](https://github.com/SMCProjekt/Antivirus-Updates/raw/main/releases/1.5.0/Antivirus.exe)
 und starten. Ab Version 1.5.0 aktualisiert sich die App selbst.
 
 ## So funktioniert der Auto-Updater
@@ -13,6 +11,6 @@ Infobereich, passiert das still, sonst fragt sie kurz nach.
 
 ## Neue Version veröffentlichen
 
-1. `releases/<Version>/SecondMC-Antivirus.exe` (+ `.sha256`) hinzufügen, alte Versionsordner löschen.
+1. `releases/<Version>/Antivirus.exe` (+ `.sha256`) hinzufügen, alte Versionsordner löschen.
 2. `latest.json` anpassen: `version`, `url`, `sha256`, `size`, `notes`, `published`.
 3. Committen und pushen. Download-Adressen müssen auf GitHub zeigen (https).
