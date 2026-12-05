@@ -1,6 +1,6 @@
 # Antivirus – Updates
 
-**Erstinstallation:** [Antivirus.exe herunterladen (Version 1.5.0)](https://github.com/SMCProjekt/Antivirus-Updates/raw/main/releases/1.5.0/Antivirus.exe)
+**Erstinstallation:** [Antivirus.exe herunterladen (Version 1.5.1)](https://github.com/SMCProjekt/Antivirus-Updates/raw/main/releases/1.5.1/Antivirus.exe)
 und starten. Ab Version 1.5.0 aktualisiert sich die App selbst.
 
 ## So funktioniert der Auto-Updater

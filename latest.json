@@ -1,8 +1,8 @@
 {
-  "version": "1.5.0",
-  "url": "https://raw.githubusercontent.com/SMCProjekt/Antivirus-Updates/main/releases/1.5.0/Antivirus.exe",
-  "sha256": "bb5e63d7b1abd828574a21d8617a01a5b4499c05f6b7847a32ce21b19167441e",
-  "size": 80356234,
-  "notes": "Automatische Updates: Die App sucht beim Start und alle 6 Stunden nach neuen Versionen und installiert sie (mit Prüfsummen-Kontrolle).",
-  "published": "2026-12-05T11:40:00Z"
+  "version": "1.5.1",
+  "url": "https://raw.githubusercontent.com/SMCProjekt/Antivirus-Updates/main/releases/1.5.1/Antivirus.exe",
+  "sha256": "141c136810bbadce97f76846e0e5bdb5136ce23610d2d1135640d037bad2344a",
+  "size": 80357258,
+  "notes": "PC Cleaner: Ein nicht lesbarer Ordner bricht die Analyse oder Bereinigung nicht mehr ab, geschützte Ordner werden verständlich erklärt. Fehlermeldungen zeigen jetzt die Ursache und öffnen auf Wunsch den Ordner mit den Logdateien. Windows 10 wird ausdrücklich unterstützt.",
+  "published": "2026-12-05T11:35:06Z"
 }
