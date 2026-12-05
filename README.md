@@ -1,8 +1,8 @@
-# SecondMC Antivirus – Updates
+# Antivirus – Updates
 
-Hier liegen die Programmdateien von **SecondMC Antivirus**.
+Hier liegen die Programmdateien von **Antivirus**.
 
-**Erstinstallation:** [SecondMC-Antivirus.exe herunterladen (Version 1.5.0)](https://github.com/SMCProjekt/SecondMC-Antivirus-Updates/raw/main/releases/1.5.0/SecondMC-Antivirus.exe)
+**Erstinstallation:** [Antivirus.exe herunterladen (Version 1.5.0)](https://github.com/SMCProjekt/SecondMC-Antivirus-Updates/raw/main/releases/1.5.0/SecondMC-Antivirus.exe)
 und starten. Ab Version 1.5.0 aktualisiert sich die App selbst.
 
 ## So funktioniert der Auto-Updater
